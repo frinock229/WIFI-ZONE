@@ -1,0 +1,204 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Css/index.css">
+    <link rel="stylesheet" href="../fontawesone/fontawesome-free-6.6.0-web/css/all.css">
+    <title>Interface</title>
+
+<style>
+
+    *{
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.connect{
+    background-color: rgba(115, 115, 244, 0.454) ;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 10;
+    width: 100%;
+    font-size: 22px;
+}
+
+.container {
+    max-width: 80%;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.container .liens ul  {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+
+}
+
+
+.container ul li {
+    margin: 28px 0;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+}
+
+
+.container .liens .lire a{
+    background-color: white;
+    font-weight: 500;
+    padding: 10px;
+    border-radius: 5px;
+    color: black;
+}
+
+ .monnaie{
+    padding-top: 30vh;
+    background-color: rgb(15, 15, 249);
+}
+
+.wifi{
+    text-align: center;
+    margin: 0 auto;
+    max-width: 80%;
+    padding-bottom: 80px;
+}
+
+p{
+    margin-top: 30px;
+}
+
+.formulaire {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 60px;
+    padding-top: 10vh;
+    margin-top: -10vh;
+}
+
+.sous {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.sous ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 20px;
+    margin: 0;
+    list-style: none;
+}
+
+
+ .sous .plus  a{
+    background-color: blue;
+    border-radius: 5px;
+    box-shadow: 10px;
+    padding: 15px;
+    border: 2px solid;
+    border-color: white;
+    text-align: center;
+} 
+
+
+.sous .essai a {
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 10px;
+    padding: 15px;
+    border: 2px solid;
+    border-color: white;
+    color: black;
+}
+
+
+h3{
+    padding-top: 10vh;
+    color: black;
+    text-align: center;
+}
+
+</style>
+</head>
+
+<body>
+
+    <!-- Partiz de la navbar -->
+
+    <div class="connect">
+        <div class="container">
+
+            <div class="logo">
+                <H2>ConnectPlus</H2>
+                <img src="../image/web.jpg" alt="LOGO DU SITE">
+            </div>
+
+            <div class="liens">
+                <ul>
+                    <li> <a href="">Connexion</a></li>
+                    <li class="lire"> <a href="">Essai gratuit</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Première partie bien bouclée -->
+
+    <!-- <div class="monnaie"> -->
+
+    <div class="monnaie">
+
+        <div class="wifi">
+            <h1>Monétisez votre connexion WiFi simplement</h1>
+            <p>La Solution professionnelle pour gérer et vendre
+                votre accès Internet avec des outils puissants
+                et interface intuitive</p>
+
+        </div>
+        <div class="formulaire">
+
+            <div class="sous">
+
+                <ul>
+                    <li class="essai"> <a href="">Commencer l'essai gratuit</a></li>
+                    <li class="plus"><a href=""> En savoir plus</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- </div> -->
+
+    <!-- Le formulaire d'essai -->
+
+    <ul class="choisir">
+        <li> <a href="#">
+                <h3>Pourquoi choisir ConnectPlus ?</h3>
+            </a> </li>
+    </ul>
+
+
+</body>
+
+</html>
